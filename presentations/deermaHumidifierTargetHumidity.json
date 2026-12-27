@@ -1,0 +1,27 @@
+{
+  "dashboard": {"states": [], "actions": [], "panelItems": []},
+  "detailView": [
+    {
+      "label": "Target humidity",
+      "displayType": "slider",
+      "slider": {
+        "range": [40, 70],
+        "unit": "targetHumidity.unit",
+        "command": "setTargetHumidity",
+        "argumentType": "integer",
+        "value": "targetHumidity.value",
+        "valueType": "integer"
+      }
+    }
+  ],
+  "automation": {
+    "conditions": [
+      {
+        "label": "Target humidity",
+        "displayType": "numberField",
+        "numberField": {"value": "targetHumidity.value", "valueType": "integer", "range": [40, 70]}
+      }
+    ],
+    "actions": []
+  }
+}

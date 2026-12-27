@@ -1,0 +1,73 @@
+{
+  "dashboard": {
+    "states": [],
+    "actions": [],
+    "panelItems": []
+  },
+  "detailView": [
+    {
+      "label": "Mode",
+      "displayType": "list",
+      "list": {
+        "command": {
+          "name": "setMode",
+          "alternatives": [
+            {
+              "key": "none",
+              "value": "None",
+              "type": "inactive"
+            },
+            {
+              "key": "constantHumidity",
+              "value": "Constant humidity",
+              "type": "active"
+            }
+          ],
+          "argumentType": "string"
+        },
+        "state": {
+          "value": "mode.value",
+          "valueType": "string",
+          "alternatives": [
+            {
+              "key": "none",
+              "value": "None",
+              "type": "inactive"
+            },
+            {
+              "key": "constantHumidity",
+              "value": "Constant humidity",
+              "type": "active"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "automation": {
+    "conditions": [
+      {
+        "label": "Mode",
+        "displayType": "list",
+        "list": {
+          "alternatives": [
+            {
+              "key": "none",
+              "value": "None",
+              "type": "active"
+            },
+            {
+              "key": "constantHumidity",
+              "value": "Constant humidity",
+              "type": "active"
+            }
+          ],
+          "value": "mode.value",
+          "valueType": "string",
+          "multiSelectable": false
+        }
+      }
+    ],
+    "actions": []
+  }
+}

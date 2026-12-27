@@ -1,0 +1,73 @@
+{
+  "dashboard": {
+    "states": [],
+    "actions": [],
+    "panelItems": []
+  },
+  "detailView": [
+    {
+      "label": "Buzzer",
+      "displayType": "list",
+      "list": {
+        "command": {
+          "name": "setBuzzer",
+          "alternatives": [
+            {
+              "key": "on",
+              "value": "On",
+              "type": "active"
+            },
+            {
+              "key": "off",
+              "value": "Off",
+              "type": "inactive"
+            }
+          ],
+          "argumentType": "string"
+        },
+        "state": {
+          "value": "buzzer.value",
+          "valueType": "string",
+          "alternatives": [
+            {
+              "key": "on",
+              "value": "On",
+              "type": "active"
+            },
+            {
+              "key": "off",
+              "value": "Off",
+              "type": "inactive"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "automation": {
+    "conditions": [
+      {
+        "label": "Buzzer",
+        "displayType": "list",
+        "list": {
+          "alternatives": [
+            {
+              "key": "on",
+              "value": "On",
+              "type": "active"
+            },
+            {
+              "key": "off",
+              "value": "Off",
+              "type": "active"
+            }
+          ],
+          "value": "buzzer.value",
+          "valueType": "string",
+          "multiSelectable": false
+        }
+      }
+    ],
+    "actions": []
+  }
+}

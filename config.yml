@@ -1,0 +1,7 @@
+name: 'Mijia Smart Humidifier (Deerma JSQ2W)'
+packageKey: 'deerma-humidifier-jsq2w'
+description: 'Xiaomi/Deerma humidifier (deerma.humidifier.jsq2w) over the local network using MIoT: temperature, humidity, target humidity, fan level, mode, water tank state, low-water and fault reporting.'
+vendorSupportInformation: 'https://github.com/ertlabs/smartthings-mijia-humidifier-jsq2w'
+permissions:
+  lan: {}
+  discovery: {}

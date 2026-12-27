@@ -1,0 +1,48 @@
+{
+  "name": "Deerma Humidifier Fan Level",
+  "attributes": {
+    "fanLevel": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "enum": [
+              "level1",
+              "level2",
+              "level3",
+              "level4"
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "value"
+        ]
+      },
+      "setter": "setFanLevel",
+      "enumCommands": []
+    }
+  },
+  "commands": {
+    "setFanLevel": {
+      "name": "setFanLevel",
+      "arguments": [
+        {
+          "name": "fanLevel",
+          "optional": false,
+          "schema": {
+            "type": "string",
+            "enum": [
+              "level1",
+              "level2",
+              "level3",
+              "level4"
+            ]
+          }
+        }
+      ],
+      "sensitive": false
+    }
+  }
+}

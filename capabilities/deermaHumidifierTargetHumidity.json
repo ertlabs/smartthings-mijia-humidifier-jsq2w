@@ -1,0 +1,47 @@
+{
+  "name": "Deerma Humidifier Target Humidity",
+  "attributes": {
+    "targetHumidity": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "integer",
+            "minimum": 40,
+            "maximum": 70
+          },
+          "unit": {
+            "type": "string",
+            "enum": [
+              "%"
+            ],
+            "default": "%"
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "value"
+        ]
+      },
+      "setter": "setTargetHumidity",
+      "enumCommands": []
+    }
+  },
+  "commands": {
+    "setTargetHumidity": {
+      "name": "setTargetHumidity",
+      "arguments": [
+        {
+          "name": "targetHumidity",
+          "optional": false,
+          "schema": {
+            "type": "integer",
+            "minimum": 40,
+            "maximum": 70
+          }
+        }
+      ],
+      "sensitive": false
+    }
+  }
+}

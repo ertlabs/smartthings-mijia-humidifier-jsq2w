@@ -1,0 +1,54 @@
+{
+  "dashboard": {
+    "states": [],
+    "actions": [],
+    "panelItems": []
+  },
+  "detailView": [
+    {
+      "label": "Status",
+      "displayType": "state",
+      "state": {
+        "label": "{{status.value}}",
+        "alternatives": [
+          {
+            "key": "idle",
+            "value": "Idle",
+            "type": "inactive"
+          },
+          {
+            "key": "busy",
+            "value": "Busy",
+            "type": "active"
+          }
+        ]
+      }
+    }
+  ],
+  "automation": {
+    "conditions": [
+      {
+        "label": "Status",
+        "displayType": "list",
+        "list": {
+          "alternatives": [
+            {
+              "key": "idle",
+              "value": "Idle",
+              "type": "active"
+            },
+            {
+              "key": "busy",
+              "value": "Busy",
+              "type": "active"
+            }
+          ],
+          "value": "status.value",
+          "valueType": "string",
+          "multiSelectable": false
+        }
+      }
+    ],
+    "actions": []
+  }
+}

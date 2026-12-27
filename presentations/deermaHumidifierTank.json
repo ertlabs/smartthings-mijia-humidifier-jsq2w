@@ -1,0 +1,54 @@
+{
+  "dashboard": {
+    "states": [],
+    "actions": [],
+    "panelItems": []
+  },
+  "detailView": [
+    {
+      "label": "Tank filled",
+      "displayType": "state",
+      "state": {
+        "label": "{{tankFilled.value}}",
+        "alternatives": [
+          {
+            "key": "on",
+            "value": "Water present",
+            "type": "inactive"
+          },
+          {
+            "key": "off",
+            "value": "Empty",
+            "type": "active"
+          }
+        ]
+      }
+    }
+  ],
+  "automation": {
+    "conditions": [
+      {
+        "label": "Tank filled",
+        "displayType": "list",
+        "list": {
+          "alternatives": [
+            {
+              "key": "on",
+              "value": "Water present",
+              "type": "active"
+            },
+            {
+              "key": "off",
+              "value": "Empty",
+              "type": "active"
+            }
+          ],
+          "value": "tankFilled.value",
+          "valueType": "string",
+          "multiSelectable": false
+        }
+      }
+    ],
+    "actions": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Deerma Humidifier Fault",
+  "attributes": {
+    "fault": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "enum": [
+              "noFaults",
+              "insufficientWater",
+              "waterSeparation"
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "value"
+        ]
+      },
+      "enumCommands": []
+    }
+  },
+  "commands": {}
+}

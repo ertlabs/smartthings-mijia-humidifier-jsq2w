@@ -1,0 +1,64 @@
+{
+  "dashboard": {
+    "states": [],
+    "actions": [],
+    "panelItems": []
+  },
+  "detailView": [
+    {
+      "label": "Fault",
+      "displayType": "state",
+      "state": {
+        "label": "{{fault.value}}",
+        "alternatives": [
+          {
+            "key": "noFaults",
+            "value": "No faults",
+            "type": "inactive"
+          },
+          {
+            "key": "insufficientWater",
+            "value": "Insufficient water",
+            "type": "active"
+          },
+          {
+            "key": "waterSeparation",
+            "value": "Water separation",
+            "type": "active"
+          }
+        ]
+      }
+    }
+  ],
+  "automation": {
+    "conditions": [
+      {
+        "label": "Fault",
+        "displayType": "list",
+        "list": {
+          "alternatives": [
+            {
+              "key": "noFaults",
+              "value": "No faults",
+              "type": "active"
+            },
+            {
+              "key": "insufficientWater",
+              "value": "Insufficient water",
+              "type": "active"
+            },
+            {
+              "key": "waterSeparation",
+              "value": "Water separation",
+              "type": "active"
+            }
+          ],
+          "value": "fault.value",
+          "valueType": "string",
+          "multiSelectable": false
+        }
+      }
+    ],
+    "actions": []
+  }
+}

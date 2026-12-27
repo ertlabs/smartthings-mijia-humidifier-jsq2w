@@ -1,0 +1,54 @@
+{
+  "dashboard": {
+    "states": [],
+    "actions": [],
+    "panelItems": []
+  },
+  "detailView": [
+    {
+      "label": "Low water",
+      "displayType": "state",
+      "state": {
+        "label": "{{lowWater.value}}",
+        "alternatives": [
+          {
+            "key": "on",
+            "value": "LOW WATER",
+            "type": "active"
+          },
+          {
+            "key": "off",
+            "value": "OK",
+            "type": "inactive"
+          }
+        ]
+      }
+    }
+  ],
+  "automation": {
+    "conditions": [
+      {
+        "label": "Low water",
+        "displayType": "list",
+        "list": {
+          "alternatives": [
+            {
+              "key": "on",
+              "value": "LOW WATER",
+              "type": "active"
+            },
+            {
+              "key": "off",
+              "value": "OK",
+              "type": "active"
+            }
+          ],
+          "value": "lowWater.value",
+          "valueType": "string",
+          "multiSelectable": false
+        }
+      }
+    ],
+    "actions": []
+  }
+}

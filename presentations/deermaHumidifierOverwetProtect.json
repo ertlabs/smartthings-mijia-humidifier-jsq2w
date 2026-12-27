@@ -1,0 +1,73 @@
+{
+  "dashboard": {
+    "states": [],
+    "actions": [],
+    "panelItems": []
+  },
+  "detailView": [
+    {
+      "label": "Overwet protection",
+      "displayType": "list",
+      "list": {
+        "command": {
+          "name": "setOverwetProtect",
+          "alternatives": [
+            {
+              "key": "on",
+              "value": "On",
+              "type": "active"
+            },
+            {
+              "key": "off",
+              "value": "Off",
+              "type": "inactive"
+            }
+          ],
+          "argumentType": "string"
+        },
+        "state": {
+          "value": "overwetProtect.value",
+          "valueType": "string",
+          "alternatives": [
+            {
+              "key": "on",
+              "value": "On",
+              "type": "active"
+            },
+            {
+              "key": "off",
+              "value": "Off",
+              "type": "inactive"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "automation": {
+    "conditions": [
+      {
+        "label": "Overwet protection",
+        "displayType": "list",
+        "list": {
+          "alternatives": [
+            {
+              "key": "on",
+              "value": "On",
+              "type": "active"
+            },
+            {
+              "key": "off",
+              "value": "Off",
+              "type": "active"
+            }
+          ],
+          "value": "overwetProtect.value",
+          "valueType": "string",
+          "multiSelectable": false
+        }
+      }
+    ],
+    "actions": []
+  }
+}

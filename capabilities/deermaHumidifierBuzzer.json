@@ -1,0 +1,44 @@
+{
+  "name": "Deerma Humidifier Buzzer",
+  "attributes": {
+    "buzzer": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "enum": [
+              "on",
+              "off"
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "value"
+        ]
+      },
+      "setter": "setBuzzer",
+      "enumCommands": []
+    }
+  },
+  "commands": {
+    "setBuzzer": {
+      "name": "setBuzzer",
+      "arguments": [
+        {
+          "name": "buzzer",
+          "optional": false,
+          "schema": {
+            "type": "string",
+            "enum": [
+              "on",
+              "off"
+            ]
+          }
+        }
+      ],
+      "sensitive": false
+    }
+  }
+}

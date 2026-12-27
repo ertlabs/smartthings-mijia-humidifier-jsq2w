@@ -1,0 +1,12 @@
+# Local working files, not part of the driver
+KAYNAK-README.md
+*.json
+!profiles/*.json
+!capabilities/*.json
+!presentations/*.json
+
+# Logs and temporary files
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db
